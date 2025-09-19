@@ -89,7 +89,7 @@ void main() {
 
 //   double szazalek = elertPont / osszPont * 100;
 
-//   if (szazalek < 0) {
+//   if (szazalek < 0 || szazalek > 100) {
 //     print("Hibás adat");
 //   } else if (szazalek >= 0 && szazalek < 50) {
 //     print("Jegy: F");
@@ -101,7 +101,8 @@ void main() {
 //     print("Jegy: C");
 //   } else if (szazalek >= 80 && szazalek < 90) {
 //     print("Jegy: B");
-//   } else if (szazalek >= 90 && szazalek < 100) {
+//   } else if (szazalek >= 90 && szazalek <= 100) {
 //     print("Jegy: A");
 //   }
 // }
+
